@@ -1,0 +1,11 @@
+# MediaPipe Hand Detection Requirements
+# Các thư viện cần thiết cho nhận diện bàn tay
+
+# Core dependencies
+mediapipe==0.10.21
+opencv-python==4.11.0.86
+numpy==1.26.4
+pyserial
+
+# Optional: For additional features
+# matplotlib==3.9.4
